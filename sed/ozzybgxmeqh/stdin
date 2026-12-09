@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Please keep the project names in alphabetical order to ensure quick and accurate searching! -->
+
+<!-- Tatlin.Object v1.12.0 -->
+
+<manifest>
+    <!-- General Setup -->
+    <remote  name="origin" fetch="ssh://git@b.yadro.com:7999" revision="master"/>
+    <remote  name="yadro" fetch="ssh://git@b.yadro.com:7999" revision="master"/>
+    <remote  name="github" fetch="ssh://git@github.com" revision="master"/>
+    <default remote="origin" revision="master" sync-j="4"/>
+
+    <!-- CYP Base and Services -->
+    <project name="CYP/cyp-main.git" path="cyp-main" revision="refs/tags/v7.0.4-to-sanity-v1.12.0-97" groups="internal" sync-s="true"/>
+
+    <!-- Open Source Services -->
+    <project name="OBJ/frostfs-contract.git" path="frostfs-contract" revision="refs/tags/v0.22.13" groups="opensource"/>
+    <project name="OBJ/frostfs-locode-db.git" path="frostfs-locode-db" revision="refs/tags/v0.5.4" groups="opensource"/>
+    <project name="OBJ/frostfs-node.git" path="frostfs-node" revision="refs/tags/v0.48.6" groups="opensource"/>
+    <project name="OBJ/frostfs-s3-gw.git" path="frostfs-s3-gw" revision="refs/tags/v0.38.4" groups="opensource"/>
+    <project name="OBJ/frostfs-s3-lifecycler.git" path="frostfs-s3-lifecycler" revision="refs/tags/v1.8.1" groups="opensource"/>
+    <project name="OBJ/neo-go.git" path="neo-go" revision="refs/tags/v0.106.0-frostfs.2" groups="opensource"/>
+
+    <!-- Tatlin.Object Services -->
+    <project name="OBJ/coredns.git" path="tatlin-object-coredns" revision="refs/tags/v1.14.0+frostfs.6" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-alert-templates.git" path="tatlin-object-alert-templates" revision="refs/tags/v0.0.2" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-be4fe.git" path="tatlin-object-be4fe" revision="refs/tags/v2.4.1" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-billing.git" path="tatlin-object-billing" revision="refs/tags/v1.4.1" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-capi.git" path="tatlin-object-capi" revision="refs/tags/v2.21.0" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-cmdb-exporter.git" path="tatlin-object-cmdb-exporter" revision="refs/tags/v1.9.1" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-contract.git" path="tatlin-object-contract" revision="refs/tags/v1.10.7" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-frontend.git" path="tatlin-object-frontend" revision="refs/tags/v1.72.0" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-iam.git" path="tatlin-object-iam" revision="refs/tags/v1.13.3" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-idp.git" path="tatlin-object-idp" revision="refs/tags/v1.13.4" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-metrics-exporters.git" path="tatlin-object-metrics-exporters" revision="refs/tags/v1.8.4" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-quota-daemon.git" path="tatlin-object-quota-daemon" revision="refs/tags/v1.9.2" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-rbac-rules.git" path="tatlin-object-rbac-rules" revision="refs/tags/v1.66.0" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-s3-auth-service.git" path="tatlin-object-s3-auth-service" revision="refs/tags/v1.16.0" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-web-gw.git" path="tatlin-object-web-gw" revision="refs/tags/v1.4.1" groups="proprietary"/>
+
+    <!-- Tatlin.Object Configuration Manager (CM) Components -->
+    <project name="OBJ/tatlin-object-alerts-defs.git" path="tatlin-object-alerts-defs" revision="refs/tags/v1.9.1-pre.14" groups="internal"/>
+    <project name="OBJ/tatlin-object-cm.git" path="tatlin-object-cm" revision="refs/tags/v1.12.1-rc.8" groups="proprietary"/>
+
+    <!-- Tatlin.Object Installer and OS/Platform -->
+    <project name="OBJ/meta-tatlin-object.git" path="meta-tatlin-object" revision="refs/tags/v1.12.0-rc.18" groups="internal"/>
+    <project name="OBJ/tatlin-object-upgrader.git" path="tatlin-object-upgrader" revision="refs/tags/v1.11.0-rc.1" groups="proprietary"/>
+    <project name="OBJ/tatlin-object-usb.git" path="tatlin-object-usb" revision="refs/tags/v1.12.0-rc.2" groups="proprietary"/>
+
+    <!-- Tests -->
+    <project name="OBJ/frostfs-aio.git" path="frostfs-aio" revision="master" groups="opensource"/>
+    <project name="OBJ/frostfs-testcases.git" path="frostfs-testcases" revision="master" groups="tests"/>
+    <project name="OBJ/frostfs-testlib.git" path="frostfs-testlib" revision="master" groups="tests"/>
+    <project name="OBJ/frostfs-node-tests.git" path="frostfs-node-tests" revision="master" groups="tests"/>
+    <project name="OBJ/frostfs-testlib-plugin-to.git" path="frostfs-testlib-plugin-to" revision="master" groups="tests"/>
+    <project name="OBJ/tatlin-object-testcases.git" path="tatlin-object-testcases" revision="master" groups="tests"/>
+    <project name="OBJ/tatlin-object-testsetup.git" path="tatlin-object-testsetup" revision="master" groups="tests"/>
+    <project name="OBJ/s3-tests.git" path="s3-tests" revision="9e60e5e578c42d2d206733c58beece860c28f9ec" groups="opensource"/>
+    <project name="OBJ/s3-tests-parser.git" path="s3-tests-parser" revision="refs/tags/v0.3.0-rc.3" groups="tests"/>
+
+    <!-- CI/CD -->
+    <project name="OBJ/jenkins-jobs.git" path="jenkins-jobs" revision="master" groups="internal"/>
+</manifest>
