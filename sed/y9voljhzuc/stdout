@@ -1,0 +1,33 @@
+mc_create_win_p.h:10:/* Copyright Adacel, 2010                                                     */
+mc_mgrmanager_p.h:10:/* Copyright Adacel, 2010                                                     */
+mc_bitmaps.h:10:/* Copyright Adacel, 2010                                                     */
+mc_seslogin_p.h:11:/* Copyright Adacel, 2010                                                     */
+mc_main_p.h:3:// Copyright 2013 by Adacel Inc.
+mc_channel.c:10:/* Copyright Adacel, 2010                                                     */
+mc_channel.h:10: * Copyright Adacel, 2009                                            *
+mc_create_win.c:10:/* Copyright Adacel, 2010                                                     */
+mc_mgrmanager.c:10:/* Copyright Adacel, 2010                                                     */
+mc_sysstatus.c:11:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_ls_cb.c:10: * Copyright Adacel, 2010                                            *
+mc_seslogin.c:10:/* Copyright Adacel, 2010                                                     */
+mc_mgrmanager.h:10:/* Copyright Adacel, 2010                                                     */
+mc_sysstatus.h:10:/* Copyright Adacel, 2010                                                     */
+mc_seslogin.h:11:/* Copyright Adacel, 2010                                                     */
+mc_debug.h:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_prf_cb.c:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_prf_cb.h:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_ls_io.c:10: * Copyright Adacel, 2010                                            *
+mc_utilfct.c:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_ls_io.h:10: * Copyright Adacel, 2010                                            *
+mc_usrmgt_ls_ui.c:10: * Copyright Adacel, 2010                                            *
+mc_usrmgt_prf_io.c:10:/* Copyright Adacel, 2010                                                     */
+mc_utilfct.h:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_ls_ui.h:10: * Copyright Adacel, 2010                                            *
+McDefinitions.h:13:/* Copyright Adacel, 2013                                                     */
+mc_usrmgt_prf_io.h:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_prf_ui.c:10:/* Copyright Adacel, 2010                                                     */
+mc_type.h:11:/* Copyright Adacel, 2010                                                     */
+MCPInit.h:6:// Copyright 2013 by Adacel Inc.
+mc_usrmgt_prf_ui.h:10:/* Copyright Adacel, 2010                                                     */
+mc_appres.h:10:/* Copyright Adacel, 2010                                                     */
+mc_usrmgt_profileData.h:10:/* Copyright Adacel, 2010                                                     */
